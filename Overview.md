@@ -1,6 +1,6 @@
 linuxでアプリケーションのテストをするときに使えそうな、フレームワークチックに書いたスクリプト
 
-## 使い方 TODO
+## How to use it TODO
 1. config/config.pyに設定を記述する
 2. 実行するコマンドを書いていく TODO
 3. test_run.pyを実行する
